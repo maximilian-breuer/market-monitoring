@@ -1,6 +1,16 @@
-# BDM
+# Real-time Market Monitoring System
 
-Big data project for the BDM course at UPC.
+Big data project for the BDM course at UPC Barcelona.
+
+It provides a complete containerized environment to ingest, process, and visualize market and social data in real time, including streaming and batch pipelines built with Kafka, Flink, Spark, and Airflow. You can run the full stack locally with Docker Compose, inspect metrics and dashboards in Grafana, and extend the ingestion and processing modules for experiments or coursework.
+
+<!-- Architecture images from docs/ -->
+## Architecture diagram
+![Architecture diagram](docs/architectur_diagram.png)
+
+## Grafana stream visualization
+![Grafana stream visualization](docs/grafana_stream_visualization.png)
+
 
 ## Structure
 
