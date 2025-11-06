@@ -1,0 +1,7 @@
+.airflow/
+.idea/
+
+__pycache__/
+*.py[cod]
+
+architecture/flink-web-upload
